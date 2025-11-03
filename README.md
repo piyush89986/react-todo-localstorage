@@ -1,16 +1,36 @@
-# React + Vite
+# ✅ React To-Do List (LocalStorage)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and efficient **To-Do List web app** built using **React** and **Tailwind CSS**, with full support for **LocalStorage persistence**.  
+This project allows users to manage their daily tasks effortlessly — add, delete, and mark them as complete — even after refreshing the browser!
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌟 Features
 
-## React Compiler
+- 📝 Add new tasks easily  
+- ❌ Delete tasks instantly  
+- ✔️ Mark tasks as completed  
+- 💾 Data is stored in **LocalStorage** — no data loss on refresh  
+- 📱 Responsive and minimal UI with **Tailwind CSS**  
+- ⚡ Built with **React + Vite** for speed and simplicity  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React + Vite  
+- **Styling:** Tailwind CSS  
+- **Storage:** LocalStorage API  
+- **Deployment:** Vercel  
+
+---
+
+
+🌐 Live Demo : https://gta-style-landing-page.vercel.app/
+
+🔗 Live Project: React To-Do List (LocalStorage)
+
+
+👨‍💻 Author
+
+Piyush Singh Tomar
